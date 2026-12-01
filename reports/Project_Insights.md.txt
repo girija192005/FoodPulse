@@ -1,0 +1,22 @@
+# FoodPulse – Project Insights
+
+## 1. Project Overview
+FoodPulse analyzes restaurant data from Zomato Bengaluru to understand ratings, customer preferences, pricing, and restaurant performance.
+
+## 2. Key Findings
+
+- Quick Bites is the most common restaurant type with 3,431 restaurants.
+- Fine Dining has the highest average rating of 4.12.
+- Whitefield has the highest restaurant count with 585 restaurants.
+- Lavelle Road has the highest average location rating of 4.08.
+- Restaurants offering table booking have an average rating of 4.12.
+- Restaurants offering online ordering have an average rating of 3.65.
+- Byg Brewski Brewing Company achieved the highest FairMatch rating of 4.88.
+
+## 3. FairMatch Rating
+
+A custom rating method was developed using customer ratings and vote counts to create a balanced restaurant ranking.
+
+## 4. Conclusion
+
+The analysis identifies restaurant trends, customer preferences, pricing patterns, and high-performing restaurant locations. These insights can help customers compare restaurants and support business decision-making.
